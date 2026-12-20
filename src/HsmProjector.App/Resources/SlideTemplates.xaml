@@ -1,0 +1,102 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:proj="clr-namespace:HsmProjector.Core.Projection;assembly=HsmProjector.Core"
+                    xmlns:v="clr-namespace:HsmProjector.App.Views">
+
+    <v:TrackedTextConverter x:Key="Tracked" />
+    <v:NotEmptyToVisibilityConverter x:Key="NotEmpty" />
+
+    <!--
+        Projection slides. All colours/fonts come from DynamicResources set on the hosting
+        SlideHost by ApplyTheme() (ProjBg, ProjText, ProjAccent, ProjMeta, ProjFont, ...).
+        Designed on a 1920x1080 canvas; SlideHost scales it with a Viewbox.
+    -->
+
+    <!-- Scripture -->
+    <DataTemplate DataType="{x:Type v:ScriptureView}">
+        <Grid Margin="250,0,230,0">
+            <StackPanel VerticalAlignment="Center">
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,28">
+                    <TextBlock Text="{Binding Reference, Converter={StaticResource Tracked}}"
+                               FontFamily="{DynamicResource ProjFont}" FontSize="{DynamicResource ProjLabelSize}"
+                               FontWeight="SemiBold" Foreground="{DynamicResource ProjAccent}" />
+                    <TextBlock Text="{Binding PageLabel}" Margin="18,0,0,0" FontFamily="{StaticResource MonoFont}"
+                               FontSize="11" Foreground="{DynamicResource ProjMeta}" VerticalAlignment="Center"
+                               Visibility="{Binding PageLabel, Converter={StaticResource NotEmpty}}" />
+                </StackPanel>
+                <TextBlock Text="{Binding Text}" TextWrapping="Wrap" LineHeight="88" LineStackingStrategy="BlockLineHeight"
+                           FontFamily="{DynamicResource ProjFont}" FontStyle="{DynamicResource ProjFontStyle}"
+                           FontSize="{DynamicResource ProjFontSize}" Foreground="{DynamicResource ProjText}"
+                           MaxWidth="1480" HorizontalAlignment="Left" />
+            </StackPanel>
+            <TextBlock Text="{Binding Translation}" HorizontalAlignment="Right" VerticalAlignment="Bottom"
+                       Margin="0,0,-60,76" FontFamily="{StaticResource MonoFont}" FontSize="14"
+                       Foreground="{DynamicResource ProjMeta}" />
+        </Grid>
+    </DataTemplate>
+
+    <!-- Lyric -->
+    <DataTemplate DataType="{x:Type v:LyricView}">
+        <Grid Margin="190,0">
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <TextBlock Text="{Binding Section, Converter={StaticResource Tracked}}" HorizontalAlignment="Center" Margin="0,0,0,24"
+                           FontFamily="{DynamicResource LyricFont}" FontSize="{DynamicResource ProjLabelSize}" FontWeight="SemiBold"
+                           Foreground="{DynamicResource ProjAccent}"
+                           Visibility="{Binding Section, Converter={StaticResource NotEmpty}}" />
+                <TextBlock Text="{Binding Text}" TextWrapping="Wrap" TextAlignment="Center" MaxWidth="1570"
+                           FontFamily="{DynamicResource LyricFont}" FontSize="{DynamicResource ProjLyricSize}"
+                           Foreground="{DynamicResource ProjText}" />
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Bottom" Margin="0,0,0,76">
+                <TextBlock Text="{Binding Title}" FontFamily="{DynamicResource LyricFont}" FontSize="13" Foreground="{DynamicResource ProjMeta}" />
+                <TextBlock Text="{Binding Counter}" Margin="20,0,0,0" FontFamily="{StaticResource MonoFont}" FontSize="11"
+                           Foreground="{DynamicResource ProjMeta}" VerticalAlignment="Center" />
+            </StackPanel>
+        </Grid>
+    </DataTemplate>
+
+    <!-- Announcement -->
+    <DataTemplate DataType="{x:Type proj:AnnouncementSlide}">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center" Margin="230,0">
+            <TextBlock Text="{Binding Title}" FontFamily="{DynamicResource ProjFont}" FontSize="52" FontWeight="SemiBold"
+                       Foreground="{DynamicResource ProjAccent}" TextAlignment="Center" TextWrapping="Wrap" Margin="0,0,0,28" />
+            <TextBlock Text="{Binding Body}" FontFamily="{DynamicResource ProjFont}" FontSize="38" FontStyle="{DynamicResource ProjFontStyle}"
+                       Foreground="{DynamicResource ProjText}" TextAlignment="Center" TextWrapping="Wrap" MaxWidth="1380" LineHeight="55"
+                       LineStackingStrategy="BlockLineHeight" />
+        </StackPanel>
+    </DataTemplate>
+
+    <!-- Logo / standby -->
+    <DataTemplate DataType="{x:Type v:LogoView}">
+        <Grid>
+            <Ellipse Width="720" Height="520" IsHitTestVisible="False">
+                <Ellipse.Fill>
+                    <RadialGradientBrush>
+                        <GradientStop Color="#1CF0A500" Offset="0" />
+                        <GradientStop Color="#0AF0A500" Offset="0.45" />
+                        <GradientStop Color="#00F0A500" Offset="0.9" />
+                    </RadialGradientBrush>
+                </Ellipse.Fill>
+            </Ellipse>
+            <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+                <Canvas Width="96" Height="62" HorizontalAlignment="Center" Margin="0,0,0,0">
+                    <Polyline Points="4,44 16,30 28,44" Stroke="{DynamicResource ProjAccent}" StrokeThickness="5" StrokeLineJoin="Round"
+                              StrokeStartLineCap="Round" StrokeEndLineCap="Round" Opacity="0.45" />
+                    <Polyline Points="22,52 48,24 74,52" Stroke="{DynamicResource ProjAccent}" StrokeThickness="5" StrokeLineJoin="Round"
+                              StrokeStartLineCap="Round" StrokeEndLineCap="Round" Opacity="0.72" />
+                    <Polyline Points="62,58 82,8 102,58" Stroke="{DynamicResource ProjAccent}" StrokeThickness="5" StrokeLineJoin="Round"
+                              StrokeStartLineCap="Round" StrokeEndLineCap="Round" />
+                </Canvas>
+                <TextBlock Text="{Binding ChurchName, Converter={StaticResource Tracked}}" Margin="0,24,0,0" HorizontalAlignment="Center"
+                           FontFamily="{DynamicResource ProjFont}" FontSize="30" Foreground="{DynamicResource ProjText}" />
+                <TextBlock Text="S T A N D B Y" Margin="0,18,0,0" HorizontalAlignment="Center" FontFamily="{StaticResource MonoFont}"
+                           FontSize="11" Foreground="{DynamicResource ProjMeta}" Visibility="{Binding StandbyVisibility}" />
+            </StackPanel>
+        </Grid>
+    </DataTemplate>
+
+    <!-- Blank: nothing but the background -->
+    <DataTemplate DataType="{x:Type v:BlankView}">
+        <Border Background="Black" />
+    </DataTemplate>
+</ResourceDictionary>

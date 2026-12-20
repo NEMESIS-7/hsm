@@ -1,0 +1,65 @@
+name: CI
+
+# Builds and tests the portable part of the app (HsmProjector.Core + the xUnit tests) on macOS, Windows and Linux.
+# The WPF app (src/HsmProjector.App) is Windows-only, so it is deliberately not built here.
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  core-tests:
+    name: Core tests (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false            # a failure on one OS must not hide the result on the others
+      matrix:
+        os:
+          - macos-latest          # Apple Silicon (arm64)
+          - windows-latest
+          - ubuntu-latest
+          # Intel Mac: add an Intel macOS runner label here if one is available to your account.
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Show environment
+        run: dotnet --info
+
+      - name: Restore
+        run: dotnet restore tests/HsmProjector.Tests/HsmProjector.Tests.csproj
+
+      - name: Test
+        run: >
+          dotnet test tests/HsmProjector.Tests/HsmProjector.Tests.csproj
+          --configuration Release --no-restore
+          --logger "trx;LogFileName=results.trx"
+          --results-directory TestResults
+
+      - name: Upload test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-results-${{ matrix.os }}
+          path: TestResults/*.trx
+
+  # Proves the Core library compiles for the Mac runtimes we would ship (Apple Silicon and Intel).
+  core-publish-mac:
+    name: Core builds for macOS (${{ matrix.rid }})
+    runs-on: macos-latest
+    strategy:
+      matrix:
+        rid: [osx-arm64, osx-x64]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+      - name: Build Core for ${{ matrix.rid }}
+        run: dotnet build src/HsmProjector.Core/HsmProjector.Core.csproj --configuration Release -r ${{ matrix.rid }} --self-contained false

@@ -1,0 +1,36 @@
+<UserControl x:Class="HsmProjector.App.Views.SlideHost"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <UserControl.Resources>
+        <SolidColorBrush x:Key="ProjBg" Color="#0A0A0A" />
+        <SolidColorBrush x:Key="ProjText" Color="#F0EDE8" />
+        <SolidColorBrush x:Key="ProjAccent" Color="#F0A500" />
+        <SolidColorBrush x:Key="ProjMeta" Color="#47F0EDE8" />
+        <FontFamily x:Key="ProjFont">EB Garamond, Georgia</FontFamily>
+        <FontFamily x:Key="LyricFont">EB Garamond, Georgia</FontFamily>
+        <FontStyle x:Key="ProjFontStyle">Italic</FontStyle>
+        <sys:Double xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ProjFontSize">72</sys:Double>
+        <sys:Double xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ProjLyricSize">85</sys:Double>
+        <sys:Double xmlns:sys="clr-namespace:System;assembly=mscorlib" x:Key="ProjLabelSize">12</sys:Double>
+    </UserControl.Resources>
+    <Border Background="{DynamicResource ProjBg}" ClipToBounds="True">
+        <Viewbox Stretch="Uniform">
+            <Grid Width="1920" Height="1080" Background="{DynamicResource ProjBg}" ClipToBounds="True">
+                <!-- Background layer: gradient, picture or looping video, then a dimmer so the words stay readable -->
+                <Border x:Name="BackBrush" Visibility="Collapsed" />
+                <Image x:Name="BackImage" Stretch="UniformToFill" HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed" />
+                <MediaElement x:Name="BackVideo" Stretch="UniformToFill" LoadedBehavior="Manual" UnloadedBehavior="Manual" IsMuted="True"
+                              Visibility="Collapsed" MediaEnded="OnVideoEnded" MediaFailed="OnVideoFailed" />
+                <Border x:Name="Dimmer" Background="Black" Opacity="0" />
+                <ContentControl x:Name="Presenter" Focusable="False" />
+                <!-- A picture or video shown on its own, over everything -->
+                <Grid x:Name="ClipLayer" Background="Black" Visibility="Collapsed">
+                    <Image x:Name="ClipImage" Stretch="Uniform" />
+                    <MediaElement x:Name="ClipVideo" Stretch="Uniform" LoadedBehavior="Manual" UnloadedBehavior="Manual" ScrubbingEnabled="True"
+                                  MediaEnded="OnClipEnded" MediaFailed="OnClipFailed" />
+                    <TextBlock x:Name="ClipLabel" Foreground="White" FontSize="72" HorizontalAlignment="Center" VerticalAlignment="Center" Visibility="Collapsed" />
+                </Grid>
+            </Grid>
+        </Viewbox>
+    </Border>
+</UserControl>

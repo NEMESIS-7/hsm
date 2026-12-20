@@ -1,0 +1,46 @@
+<Window x:Class="HsmProjector.App.Panels.SongEditorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Song" Width="640" Height="700" WindowStartupLocation="CenterOwner" Background="{StaticResource BgBase}"
+        FontFamily="{StaticResource UiFont}" ShowInTaskbar="False">
+    <Grid Margin="22">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" /><RowDefinition Height="*" /><RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="Heading" Text="New song" Style="{StaticResource PageTitle}" Margin="0,0,0,16" />
+
+        <StackPanel Grid.Row="1" Margin="0,0,0,12">
+            <TextBlock Text="TITLE" Style="{StaticResource SectionLabel}" />
+            <TextBox x:Name="TitleBox" />
+        </StackPanel>
+
+        <Grid Grid.Row="2" Margin="0,0,0,12">
+            <Grid.ColumnDefinitions><ColumnDefinition Width="*" /><ColumnDefinition Width="12" /><ColumnDefinition Width="*" /></Grid.ColumnDefinitions>
+            <StackPanel><TextBlock Text="AUTHOR / WRITER" Style="{StaticResource SectionLabel}" /><TextBox x:Name="AuthorBox" /></StackPanel>
+            <StackPanel Grid.Column="2"><TextBlock Text="ARTIST" Style="{StaticResource SectionLabel}" /><TextBox x:Name="ArtistBox" /></StackPanel>
+        </Grid>
+
+        <StackPanel Grid.Row="3" Margin="0,0,0,6">
+            <Grid>
+                <TextBlock Text="LYRICS" Style="{StaticResource SectionLabel}" VerticalAlignment="Center" />
+                <Button Content="Find lyrics online…" HorizontalAlignment="Right" Padding="12,4" FontSize="12" Click="OnFindOnline" />
+            </Grid>
+            <TextBlock Style="{StaticResource Muted}" TextWrapping="Wrap" FontSize="11"
+                       Text="Put a section name in [brackets] on its own line — [Verse 1], [Chorus]. A blank line inside a section starts a new slide. Without any [section] the whole text becomes slides labelled Verse." />
+        </StackPanel>
+
+        <TextBox x:Name="LyricsBox" Grid.Row="4" AcceptsReturn="True" TextWrapping="Wrap" VerticalScrollBarVisibility="Auto" FontSize="14"
+                 VerticalContentAlignment="Top" TextChanged="OnLyricsChanged" />
+
+        <Grid Grid.Row="5" Margin="0,16,0,0">
+            <TextBlock x:Name="SlideCount" Style="{StaticResource Muted}" VerticalAlignment="Center" />
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button x:Name="DeleteButton" Content="Delete" Style="{StaticResource DangerButton}" Click="OnDelete" Margin="0,0,16,0" Visibility="Collapsed" />
+                <Button Content="Cancel" IsCancel="True" Margin="0,0,8,0" Click="OnCancel" />
+                <Button Content="Save song" Style="{StaticResource PrimaryButton}" IsDefault="False" Click="OnSave" />
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>

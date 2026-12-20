@@ -1,0 +1,42 @@
+<Window x:Class="HsmProjector.App.Panels.AccuracyTestWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Voice accuracy test" Width="860" Height="700" WindowStartupLocation="CenterOwner" Background="{StaticResource BgBase}"
+        FontFamily="{StaticResource UiFont}" ShowInTaskbar="False" PreviewKeyDown="OnKey">
+    <Grid Margin="26">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" /><RowDefinition Height="Auto" /><RowDefinition Height="*" /><RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel Grid.Row="0">
+            <TextBlock Text="Voice accuracy test" Style="{StaticResource PageTitle}" />
+            <TextBlock x:Name="Intro" Style="{StaticResource Muted}" TextWrapping="Wrap" Margin="0,4,0,14"
+                       Text="Read each reference aloud the way you normally would in a service, at your normal distance from the microphone — use the real church microphone setup if you can. Press Space to start, Space again when you've finished." />
+            <ProgressBar x:Name="Overall" Height="4" Minimum="0" Maximum="1" Background="{StaticResource BgOverlay}" Foreground="{StaticResource Accent}" BorderThickness="0" />
+            <TextBlock x:Name="ProgressText" Style="{StaticResource Muted}" FontSize="11" Margin="0,6,0,0" />
+        </StackPanel>
+
+        <Border Grid.Row="1" Style="{StaticResource Card}" Margin="0,18,0,0">
+            <StackPanel>
+                <TextBlock x:Name="Prompt" FontSize="40" FontWeight="SemiBold" HorizontalAlignment="Center" Text="Ready?" />
+                <TextBlock x:Name="State" Style="{StaticResource Muted}" HorizontalAlignment="Center" Margin="0,6,0,12" Text="Press Space to begin" />
+                <ProgressBar x:Name="Level" Height="8" Minimum="0" Maximum="1" Background="{StaticResource BgOverlay}" Foreground="{StaticResource Green}" BorderThickness="0" />
+                <TextBlock x:Name="Mic" Style="{StaticResource Muted}" FontSize="11" Margin="0,6,0,0" HorizontalAlignment="Center" />
+            </StackPanel>
+        </Border>
+
+        <Border Grid.Row="2" Style="{StaticResource Card}" Margin="0,14,0,0">
+            <ScrollViewer VerticalScrollBarVisibility="Auto">
+                <TextBlock x:Name="Report" TextWrapping="Wrap" FontFamily="Consolas" FontSize="13" LineHeight="20" />
+            </ScrollViewer>
+        </Border>
+
+        <StackPanel Grid.Row="3" Orientation="Horizontal" HorizontalAlignment="Right" Margin="0,16,0,0">
+            <Button x:Name="OpenFolder" Content="Open recordings folder" Margin="0,0,8,0" Click="OnOpenFolder" Visibility="Collapsed" />
+            <Button x:Name="RedoButton" Content="Redo this one" Margin="0,0,8,0" Click="OnRedo" IsEnabled="False" />
+            <Button x:Name="SkipButton" Content="Skip" Margin="0,0,8,0" Click="OnSkip" />
+            <Button x:Name="FinishButton" Content="Finish now" Margin="0,0,8,0" Click="OnFinish" />
+            <Button x:Name="MainButton" Content="Start  (Space)" Style="{StaticResource PrimaryButton}" Padding="22,9" Click="OnMain" />
+        </StackPanel>
+    </Grid>
+</Window>

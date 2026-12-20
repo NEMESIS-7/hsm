@@ -1,0 +1,15 @@
+bin/
+obj/
+publish/
+*.user
+.vs/
+.idea/
+TestResults/
+*.trx
+
+# Speech models are large downloads (see README) — keep them out of the repository.
+data/vosk-model/
+data/vosk-model-lgraph/
+data/_*/
+data/whisper/
+cloud-test/

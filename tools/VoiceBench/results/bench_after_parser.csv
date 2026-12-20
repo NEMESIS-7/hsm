@@ -1,0 +1,401 @@
+template,voice,rate,cond,said,heard,expected,got,ok
+chapter-verse,David,2,quiet,"hebrews chapter eleven verse one","hebrews chapter eleven verse one",hebrews 11:1,hebrews 11:1,True
+book-of,David,2,noisy,"the book of third john one verse two","the book esther john one verse",3john 1:2,(none),False
+chapter-verse,Zira,2,clean,"galatians chapter five verse twenty two","chapter five verse twenty two",galatians 5:22,(none),False
+chapter-verse,Zira,-2,noisy,"deuteronomy chapter thirty one verse six","two deuteronomy chapter thirty one verse six",deuteronomy 31:6,deuteronomy 31:6,True
+bare-numbers,David,0,clean,"exodus fourteen fourteen","exodus fourteen fourteen",exodus 14:14,exodus 14:14,True
+sentence,David,2,quiet,"turn with me to philippians chapter four verse thirteen","chapter four verse thirteen",philippians 4:13,(none),False
+book-of,David,2,quiet,"the book of third john one verse two","the book esther john one verse two",3john 1:2,john 1:2,False
+book-of,David,2,quiet,"the book of habakkuk two verse three","the book of  two verse three",habakkuk 2:3,(none),False
+chapter-verse,Zira,0,clean,"mark chapter sixteen verse fifteen","mark chapter sixteen verse fifteen",mark 16:15,mark 16:15,True
+book-of,David,2,clean,"the book of second kings six verse sixteen","the book of second kings six verse sixteen",2kings 6:16,2kings 6:16,True
+sentence,Zira,0,noisy,"turn with me to first corinthians chapter thirteen verse four","deuteronomy to first corinthians chapter thirteen verse four",1corinthians 13:4,1corinthians 13:4,True
+bare-numbers,David,2,clean,"james one five","james one five",james 1:5,james 1:5,True
+bare-numbers,Zira,2,noisy,"second chronicles seven fourteen","second chronicles seven fourteen",2chronicles 7:14,2chronicles 7:14,True
+sentence,David,-2,noisy,"turn with me to malachi chapter three verse ten","chapter three verse ten",malachi 3:10,(none),False
+sentence,Zira,-2,noisy,"turn with me to second kings chapter six verse sixteen","deuteronomy to second kings chapter six verse sixteen",2kings 6:16,2kings 6:16,True
+bare-numbers,Zira,0,quiet,"isaiah forty thirty one","isaiah forty thirty one",isaiah 40:31,isaiah 40:31,True
+chapter-verse,David,-2,clean,"habakkuk chapter two verse three","chapter two verse three",habakkuk 2:3,(none),False
+chapter-verse,Zira,-2,clean,"nehemiah chapter eight verse ten","nehemiah chapter eight verse ten",nehemiah 8:10,nehemiah 8:10,True
+book-of,Zira,2,clean,"the book of lamentations three verse twenty two","the book of lamentations three verse twenty two",lamentations 3:22,lamentations 3:22,True
+book-of,David,2,noisy,"the book of second kings six verse sixteen","the book of second kings six verse sixteen",2kings 6:16,2kings 6:16,True
+bare-numbers,David,-2,quiet,"proverbs three five","proverbs three five",proverbs 3:5,proverbs 3:5,True
+chapter-verse,Zira,-2,clean,"malachi chapter three verse ten","chapter three verse ten",malachi 3:10,(none),False
+book-of,Zira,-2,quiet,"the book of titus two verse eleven","the book of titus two verse eleven",titus 2:11,titus 2:11,True
+bare-numbers,David,-2,noisy,"habakkuk two three","three",habakkuk 2:3,(none),False
+bare-numbers,Zira,-2,quiet,"psalm one hundred and thirty nine fourteen","psalm one hundred and thirty nine fourteen",psalms 139:14,psalms 139:14,True
+range-to,Zira,-2,quiet,"lamentations chapter three verse twenty two to twenty three","lamentations chapter three verse twenty two to twenty three",lamentations 3:22-23,lamentations 3:22-23,True
+range-through,Zira,0,noisy,"first thessalonians five verses sixteen through eighteen","first romans five verses sixteen through eighteen",1thessalonians 5:16-18,romans 5:16-18,False
+book-of,David,-2,quiet,"the book of jeremiah twenty nine verse eleven","the book of jeremiah twenty nine verse eleven",jeremiah 29:11,jeremiah 29:11,True
+chapter-verse,Zira,-2,clean,"galatians chapter five verse twenty two","chapter five verse twenty two",galatians 5:22,(none),False
+sentence,David,0,noisy,"turn with me to micah chapter six verse eight","matthew micah chapter six verse eight",micah 6:8,micah 6:8,True
+sentence,Zira,0,clean,"turn with me to isaiah chapter forty verse thirty one","two isaiah chapter forty verse thirty one",isaiah 40:31,isaiah 40:31,True
+bare-numbers,Zira,-2,clean,"john three sixteen","john three sixteen",john 3:16,john 3:16,True
+sentence,David,2,noisy,"turn with me to micah chapter six verse eight","matthew micah chapter six verse eight",micah 6:8,micah 6:8,True
+bare-numbers,Zira,0,clean,"second corinthians five seventeen","second corinthians five seventeen",2corinthians 5:17,2corinthians 5:17,True
+range-through,David,-2,quiet,"psalm twenty three verses one through six","psalm twenty three verses one through six",psalms 23:1-6,psalms 23:1-6,True
+bare-numbers,Zira,0,noisy,"lamentations three twenty two","lamentations three twenty two",lamentations 3:22,lamentations 3:22,True
+sentence,Zira,0,clean,"turn with me to zechariah chapter four verse six","chapter four verse six",zechariah 4:6,(none),False
+bare-numbers,David,2,noisy,"zechariah four six","four six",zechariah 4:6,(none),False
+sentence,Zira,0,clean,"turn with me to genesis chapter one verse one","genesis chapter one verse one",genesis 1:1,genesis 1:1,True
+book-of,Zira,2,quiet,"the book of first corinthians thirteen verse four","the book first corinthians thirteen verse four",1corinthians 13:4,1corinthians 13:4,True
+book-of,Zira,-2,clean,"the book of habakkuk two verse three","the book of  two verse three",habakkuk 2:3,(none),False
+book-of,David,2,noisy,"the book of second timothy three verse sixteen","the book of second timothy three verse sixty",2timothy 3:16,2timothy 3:60,False
+range-through,Zira,2,quiet,"lamentations three verses twenty two through twenty three","lamentations three verses twenty two through twenty three",lamentations 3:22-23,lamentations 3:22-23,True
+bare-numbers,Zira,0,noisy,"habakkuk two three","two three",habakkuk 2:3,(none),False
+sentence,Zira,2,clean,"turn with me to joshua chapter one verse nine","joshua chapter one verse nine",joshua 1:9,joshua 1:9,True
+book-of,Zira,-2,clean,"the book of micah six verse eight","the book of micah six verse eight",micah 6:8,micah 6:8,True
+book-of,Zira,-2,clean,"the book of galatians five verse twenty two","the book  five verse twenty two",galatians 5:22,(none),False
+chapter-verse,Zira,2,clean,"john chapter three verse sixteen","john chapter three verse sixteen",john 3:16,john 3:16,True
+bare-numbers,Zira,2,quiet,"nehemiah eight ten","nehemiah eighteen",nehemiah 8:10,(none),False
+bare-numbers,David,0,quiet,"nehemiah eight ten","nehemiah ten",nehemiah 8:10,(none),False
+chapter-verse,Zira,2,clean,"psalm chapter twenty three verse one","psalm chapter twenty three verse one",psalms 23:1,psalms 23:1,True
+sentence,David,0,clean,"turn with me to proverbs chapter three verse five","two proverbs chapter three verse five",proverbs 3:5,proverbs 3:5,True
+bare-numbers,Zira,0,quiet,"micah six eight","micah six eight",micah 6:8,micah 6:8,True
+chapter-verse,Zira,-2,clean,"first samuel chapter seventeen verse forty seven","first samuel chapter seventeen verse forty seven",1samuel 17:47,1samuel 17:47,True
+sentence,Zira,0,noisy,"turn with me to psalm chapter twenty three verse one","deuteronomy to psalm chapter twenty three verse one",psalms 23:1,psalms 23:1,True
+bare-numbers,David,0,noisy,"zechariah four six","four six",zechariah 4:6,(none),False
+book-of,David,2,clean,"the book of titus two verse eleven","the book of titus two verse eleven",titus 2:11,titus 2:11,True
+range-through,Zira,2,noisy,"ephesians two verses eight through nine","ephesians two verses eight through nine",ephesians 2:8-9,ephesians 2:8-9,True
+bare-numbers,Zira,2,noisy,"james one five","james one five",james 1:5,james 1:5,True
+sentence,David,0,quiet,"turn with me to philippians chapter four verse thirteen","chapter four verse thirteen",philippians 4:13,(none),False
+bare-numbers,David,0,quiet,"second corinthians five seventeen","second corinthians five seventeen",2corinthians 5:17,2corinthians 5:17,True
+chapter-verse,David,-2,quiet,"second timothy chapter three verse sixteen","second timothy chapter three verse sixteen",2timothy 3:16,2timothy 3:16,True
+sentence,David,-2,clean,"turn with me to habakkuk chapter two verse three","chapter two verse three",habakkuk 2:3,(none),False
+book-of,Zira,0,quiet,"the book of malachi three verse ten","the book  three verse ten",malachi 3:10,(none),False
+sentence,David,2,noisy,"turn with me to nehemiah chapter eight verse ten","peter nehemiah chapter eight verse ten",nehemiah 8:10,nehemiah 8:10,True
+chapter-verse,David,-2,quiet,"first samuel chapter seventeen verse forty seven","first samuel chapter seventeen verse forty seven",1samuel 17:47,1samuel 17:47,True
+book-of,Zira,0,quiet,"the book of jeremiah twenty nine verse eleven","the book of jeremiah twenty nine verse eleven",jeremiah 29:11,jeremiah 29:11,True
+bare-numbers,David,2,clean,"second timothy three sixteen","second timothy three sixteen",2timothy 3:16,2timothy 3:16,True
+bare-numbers,David,0,noisy,"luke fifteen twenty","luke fifteen twenty",luke 15:20,luke 15:20,True
+book-of,Zira,2,clean,"the book of isaiah forty verse thirty one","the book of isaiah forty verse thirty one",isaiah 40:31,isaiah 40:31,True
+range-through,Zira,-2,quiet,"psalm twenty three verses one through six","psalm twenty three verses one through six",psalms 23:1-6,psalms 23:1-6,True
+book-of,David,0,clean,"the book of galatians five verse twenty two","the book revelation five verse twenty two",galatians 5:22,revelation 5:22,False
+book-of,Zira,2,noisy,"the book of psalm one hundred and nineteen verse one hundred and five","psalm one hundred nineteen verse one hundred and five",psalms 119:105,psalms 119:105,True
+bare-numbers,David,-2,quiet,"zechariah four six","four six",zechariah 4:6,(none),False
+chapter-verse,David,-2,noisy,"psalm chapter ninety one verse one","psalm chapter ninety one verse one",psalms 91:1,psalms 91:1,True
+book-of,Zira,2,quiet,"the book of first thessalonians five verse sixteen","the book first  five verse sixteen",1thessalonians 5:16,(none),False
+bare-numbers,Zira,2,noisy,"psalm one hundred and fifty six","psalm one hundred and fifty six",psalms 150:6,(none),False
+chapter-verse,Zira,0,quiet,"second kings chapter six verse sixteen","second kings chapter six verse sixteen",2kings 6:16,2kings 6:16,True
+bare-numbers,Zira,-2,noisy,"matthew six thirty three","matthew six thirty three",matthew 6:33,matthew 6:33,True
+book-of,David,-2,noisy,"the book of ephesians two verse eight","the book of ephesians two verse eight",ephesians 2:8,ephesians 2:8,True
+sentence,Zira,0,noisy,"turn with me to second kings chapter six verse sixteen","deuteronomy to second kings chapter six verse sixteen",2kings 6:16,2kings 6:16,True
+bare-numbers,Zira,2,quiet,"acts one eight","acts one eight",acts 1:8,acts 1:8,True
+chapter-verse,David,0,quiet,"first samuel chapter seventeen verse forty seven","first samuel chapter seventeen verse forty seven",1samuel 17:47,1samuel 17:47,True
+book-of,David,-2,quiet,"the book of first samuel seventeen verse forty seven","the book of first samuel seventeen verse forty seven",1samuel 17:47,1samuel 17:47,True
+chapter-verse,Zira,2,noisy,"mark chapter sixteen verse fifteen","mark chapter sixteen verse fifteen",mark 16:15,mark 16:15,True
+book-of,Zira,0,clean,"the book of habakkuk two verse three","the book of  two verse three",habakkuk 2:3,(none),False
+book-of,David,-2,noisy,"the book of revelation twenty one verse four","the book of revelation twenty one verse four",revelation 21:4,revelation 21:4,True
+bare-numbers,Zira,0,quiet,"philippians four thirteen","corinthians four thirteen",philippians 4:13,(none),False
+sentence,Zira,2,noisy,"turn with me to joshua chapter one verse nine","deuteronomy to joshua chapter one verse nine",joshua 1:9,joshua 1:9,True
+book-of,Zira,0,clean,"the book of exodus fourteen verse fourteen","the book of exodus fourteen verse fourteen",exodus 14:14,exodus 14:14,True
+sentence,Zira,-2,noisy,"turn with me to habakkuk chapter two verse three","chapter two verse three",habakkuk 2:3,(none),False
+bare-numbers,David,-2,noisy,"acts one eight","acts one",acts 1:8,(none),False
+sentence,Zira,2,quiet,"turn with me to first samuel chapter seventeen verse forty seven","peter first samuel chapter seventeen verse forty seven",1samuel 17:47,1samuel 17:47,True
+chapter-verse,Zira,0,noisy,"second timothy chapter three verse sixteen","second timothy chapter three verse sixteen",2timothy 3:16,2timothy 3:16,True
+bare-numbers,Zira,0,noisy,"galatians five twenty two","revelation five twenty two",galatians 5:22,revelation 5:22,False
+bare-numbers,David,2,noisy,"second chronicles seven fourteen","second chronicles seven fourteen",2chronicles 7:14,2chronicles 7:14,True
+bare-numbers,David,2,noisy,"luke fifteen twenty","luke fifteen twenty",luke 15:20,luke 15:20,True
+book-of,Zira,2,clean,"the book of ezekiel thirty six verse twenty six","the book ezekiel thirty six verse twenty six",ezekiel 36:26,ezekiel 36:26,True
+chapter-verse,David,-2,clean,"isaiah chapter forty verse thirty one","isaiah chapter forty verse thirty one",isaiah 40:31,isaiah 40:31,True
+chapter-verse,Zira,0,quiet,"luke chapter fifteen verse twenty","luke chapter fifteen verse twenty",luke 15:20,luke 15:20,True
+bare-numbers,David,2,clean,"malachi three ten","three ten",malachi 3:10,(none),False
+book-of,David,0,clean,"the book of joshua one verse nine","the book of joshua one verse nine",joshua 1:9,joshua 1:9,True
+bare-numbers,David,-2,clean,"first peter five seven","first peter five seven",1peter 5:7,1peter 5:7,True
+range-through,Zira,2,clean,"proverbs three verses five through six","proverbs three verses five through six",proverbs 3:5-6,proverbs 3:5-6,True
+book-of,David,0,clean,"the book of deuteronomy thirty one verse six","the book of deuteronomy thirty one verse six",deuteronomy 31:6,deuteronomy 31:6,True
+sentence,David,0,clean,"turn with me to zechariah chapter four verse six","chapter four verse six",zechariah 4:6,(none),False
+bare-numbers,Zira,2,noisy,"psalm forty six ten","psalm forty six ten",psalms 46:10,psalms 46:10,True
+book-of,David,2,noisy,"the book of exodus fourteen verse fourteen","the book of exodus fourteen verse forty",exodus 14:14,exodus 14:40,False
+chapter-verse,David,-2,quiet,"third john chapter one verse two","the john chapter one verse two",3john 1:2,john 1:2,False
+range-to,Zira,0,clean,"romans chapter eight verse twenty eight to thirty","romans chapter eight verse twenty eight to thirty",romans 8:28-30,romans 8:28-30,True
+chapter-verse,Zira,2,noisy,"first corinthians chapter thirteen verse four","first corinthians chapter thirteen verse four",1corinthians 13:4,1corinthians 13:4,True
+bare-numbers,Zira,2,clean,"second timothy three sixteen","second timothy three sixteen",2timothy 3:16,2timothy 3:16,True
+bare-numbers,David,2,clean,"zechariah four six","four six",zechariah 4:6,(none),False
+bare-numbers,Zira,-2,noisy,"hebrews eleven one","hebrews eleven one",hebrews 11:1,hebrews 11:1,True
+range-through,David,2,clean,"galatians five verses twenty two through twenty three","five verses twenty two through twenty three",galatians 5:22-23,(none),False
+sentence,David,2,noisy,"turn with me to second chronicles chapter seven verse fourteen","matthew second chronicles chapter seven verse forty",2chronicles 7:14,2chronicles 7:40,False
+book-of,Zira,2,quiet,"the book of romans eight verse twenty eight","the book romans eight verse twenty eight",romans 8:28,romans 8:28,True
+bare-numbers,David,0,clean,"deuteronomy thirty one six","deuteronomy thirty one six",deuteronomy 31:6,deuteronomy 31:6,True
+chapter-verse,Zira,-2,quiet,"colossians chapter three verse twenty three","chapter three verse twenty three",colossians 3:23,(none),False
+sentence,Zira,2,clean,"turn with me to habakkuk chapter two verse three","chapter two verse three",habakkuk 2:3,(none),False
+chapter-verse,Zira,0,clean,"revelation chapter twenty one verse four","revelation chapter twenty one verse four",revelation 21:4,revelation 21:4,True
+bare-numbers,David,-2,noisy,"joshua one nine","joshua one nine",joshua 1:9,joshua 1:9,True
+bare-numbers,David,0,noisy,"micah six eight","micah sixty",micah 6:8,(none),False
+chapter-verse,Zira,2,quiet,"psalm chapter ninety one verse one","psalm chapter ninety one verse one",psalms 91:1,psalms 91:1,True
+range-through,Zira,-2,quiet,"romans eight verses twenty eight through thirty","romans eight verses twenty eight through thirty",romans 8:28-30,romans 8:28-30,True
+bare-numbers,Zira,2,clean,"ephesians two eight","ephesians two eight",ephesians 2:8,ephesians 2:8,True
+chapter-verse,Zira,2,quiet,"nehemiah chapter eight verse ten","nehemiah chapter eight verse ten",nehemiah 8:10,nehemiah 8:10,True
+bare-numbers,David,2,noisy,"micah six eight","micah sixty",micah 6:8,(none),False
+book-of,Zira,-2,noisy,"the book of genesis one verse one","the of genesis one verse one",genesis 1:1,genesis 1:1,True
+chapter-verse,David,2,clean,"first john chapter one verse nine","first john chapter one verse nine",1john 1:9,1john 1:9,True
+chapter-verse,Zira,-2,quiet,"habakkuk chapter two verse three","chapter two verse three",habakkuk 2:3,(none),False
+chapter-verse,Zira,-2,quiet,"james chapter one verse five","james chapter one verse five",james 1:5,james 1:5,True
+book-of,David,-2,clean,"the book of luke fifteen verse twenty","the book of luke fifteen verse twenty",luke 15:20,luke 15:20,True
+chapter-verse,Zira,2,noisy,"psalm chapter forty six verse ten","psalm chapter forty six first ten",psalms 46:10,(none),False
+sentence,Zira,0,noisy,"turn with me to romans chapter eight verse twenty eight","deuteronomy to romans chapter eight verse twenty eight",romans 8:28,romans 8:28,True
+book-of,Zira,0,quiet,"the book of psalm twenty three verse one","the book of psalm twenty three verse one",psalms 23:1,psalms 23:1,True
+bare-numbers,David,0,noisy,"james one five","james one five",james 1:5,james 1:5,True
+chapter-verse,David,-2,clean,"joshua chapter one verse nine","joshua chapter one verse nine",joshua 1:9,joshua 1:9,True
+chapter-verse,David,2,clean,"ezekiel chapter thirty six verse twenty six","ezekiel chapter thirty six verse twenty six",ezekiel 36:26,ezekiel 36:26,True
+bare-numbers,Zira,2,quiet,"jeremiah twenty nine eleven","jeremiah twenty nine eleven",jeremiah 29:11,jeremiah 29:11,True
+sentence,David,-2,clean,"turn with me to joshua chapter one verse nine","two joshua chapter one verse nine",joshua 1:9,joshua 1:9,True
+book-of,David,0,noisy,"the book of genesis one verse one","the book of genesis one verse one",genesis 1:1,genesis 1:1,True
+chapter-verse,Zira,-2,quiet,"genesis chapter one verse one","genesis chapter one verse one",genesis 1:1,genesis 1:1,True
+book-of,David,-2,noisy,"the book of psalm one hundred and nineteen verse one hundred and five","the book of psalm one hundred and nineteen verse one hundred and five",psalms 119:105,psalms 119:105,True
+sentence,David,0,noisy,"turn with me to psalm chapter one hundred and fifty verse six","psalm chapter one hundred and fifty verse six",psalms 150:6,psalms 150:6,True
+bare-numbers,David,0,noisy,"psalm ninety one one","psalm ninety one one",psalms 91:1,psalms 91:1,True
+book-of,David,-2,clean,"the book of psalm one hundred and fifty verse six","the book of psalm one hundred and fifty verse six",psalms 150:6,psalms 150:6,True
+book-of,David,2,clean,"the book of romans eight verse twenty eight","the book of romans eight verse twenty eight",romans 8:28,romans 8:28,True
+bare-numbers,Zira,-2,quiet,"daniel three seventeen","daniel three seventeen",daniel 3:17,daniel 3:17,True
+sentence,Zira,2,noisy,"turn with me to psalm chapter forty six verse ten","deuteronomy to psalm chapter forty six verse ten",psalms 46:10,psalms 46:10,True
+chapter-verse,Zira,-2,quiet,"ezekiel chapter thirty six verse twenty six","ezekiel chapter thirty six verse twenty six",ezekiel 36:26,ezekiel 36:26,True
+chapter-verse,Zira,2,quiet,"luke chapter fifteen verse twenty","chapter fifteen verse twenty",luke 15:20,(none),False
+bare-numbers,Zira,0,quiet,"malachi three ten","three ten",malachi 3:10,(none),False
+book-of,David,-2,quiet,"the book of psalm one hundred and thirty nine verse fourteen","the book of psalm one hundred and thirty nine verse fourteen",psalms 139:14,psalms 139:14,True
+sentence,David,-2,noisy,"turn with me to second corinthians chapter five verse seventeen","matthew second corinthians chapter five verse seventeen",2corinthians 5:17,2corinthians 5:17,True
+book-of,Zira,-2,noisy,"the book of second corinthians five verse seventeen","the book of second corinthians five verse seventeen",2corinthians 5:17,2corinthians 5:17,True
+sentence,Zira,-2,clean,"turn with me to titus chapter two verse eleven","titus chapter two verse eleven",titus 2:11,titus 2:11,True
+book-of,David,-2,clean,"the book of first peter five verse seven","the book of first peter five verse seven",1peter 5:7,1peter 5:7,True
+range-through,Zira,2,noisy,"lamentations three verses twenty two through twenty three","lamentations three verses twenty to through twenty three",lamentations 3:22-23,lamentations 3:20,False
+chapter-verse,David,2,quiet,"mark chapter sixteen verse fifteen","mark chapter sixteen verse fifteen",mark 16:15,mark 16:15,True
+sentence,David,0,quiet,"turn with me to malachi chapter three verse ten","chapter three verse ten",malachi 3:10,(none),False
+bare-numbers,Zira,0,clean,"romans eight twenty eight","romans eight twenty eight",romans 8:28,romans 8:28,True
+sentence,Zira,-2,quiet,"turn with me to first peter chapter five verse seven","to first peter chapter five verse seven",1peter 5:7,1peter 5:7,True
+bare-numbers,Zira,2,noisy,"proverbs three five","proverbs three five",proverbs 3:5,proverbs 3:5,True
+chapter-verse,David,-2,quiet,"psalm chapter one hundred and nineteen verse one hundred and five","psalm chapter one hundred and nineteen verse one hundred and five",psalms 119:105,psalms 119:105,True
+sentence,Zira,0,clean,"turn with me to lamentations chapter three verse twenty two","to lamentations chapter three verse twenty two",lamentations 3:22,lamentations 3:22,True
+book-of,Zira,-2,noisy,"the book of james one verse five","the book of james one verse five",james 1:5,james 1:5,True
+sentence,Zira,0,clean,"turn with me to revelation chapter twenty one verse four","to revelation chapter twenty one verse four",revelation 21:4,revelation 21:4,True
+sentence,David,2,quiet,"turn with me to second chronicles chapter seven verse fourteen","matthew second chronicles chapter seven verse fourteen",2chronicles 7:14,2chronicles 7:14,True
+sentence,David,0,clean,"turn with me to genesis chapter one verse one","two genesis chapter one verse one",genesis 1:1,genesis 1:1,True
+range-through,Zira,2,quiet,"psalm ninety one verses one through two","psalm ninety one verses one through two",psalms 91:1-2,psalms 91:1-2,True
+chapter-verse,David,0,noisy,"second timothy chapter three verse sixteen","second timothy chapter three verse sixteen",2timothy 3:16,2timothy 3:16,True
+book-of,Zira,2,clean,"the book of ephesians two verse eight","the book ephesians two verse eight",ephesians 2:8,ephesians 2:8,True
+bare-numbers,David,2,clean,"joshua one nine","joshua one nine",joshua 1:9,joshua 1:9,True
+sentence,Zira,0,noisy,"turn with me to acts chapter one verse eight","deuteronomy two acts chapter one verse eight",acts 1:8,acts 1:8,True
+book-of,David,-2,noisy,"the book of first corinthians thirteen verse four","the book of first corinthians thirteen verse four",1corinthians 13:4,1corinthians 13:4,True
+book-of,Zira,2,quiet,"the book of proverbs three verse five","the book proverbs three verse five",proverbs 3:5,proverbs 3:5,True
+book-of,David,0,quiet,"the book of colossians three verse twenty three","the book  three verse twenty three",colossians 3:23,(none),False
+chapter-verse,Zira,-2,quiet,"john chapter three verse sixteen","john chapter three verse sixteen",john 3:16,john 3:16,True
+book-of,Zira,2,noisy,"the book of second timothy three verse sixteen","second timothy three verse sixteen",2timothy 3:16,2timothy 3:16,True
+book-of,David,-2,clean,"the book of second kings six verse sixteen","the book of second kings six verse sixteen",2kings 6:16,2kings 6:16,True
+bare-numbers,David,2,quiet,"james one five","james one five",james 1:5,james 1:5,True
+book-of,David,2,quiet,"the book of lamentations three verse twenty two","the book lamentations three verse twenty two",lamentations 3:22,lamentations 3:22,True
+sentence,David,2,noisy,"turn with me to mark chapter sixteen verse fifteen","peter mark chapter sixteen verse fifty",mark 16:15,mark 16:50,False
+sentence,Zira,0,noisy,"turn with me to titus chapter two verse eleven","deuteronomy to titus chapter two verse eleven",titus 2:11,titus 2:11,True
+bare-numbers,Zira,0,noisy,"philippians four thirteen","corinthians four thirteen",philippians 4:13,(none),False
+chapter-verse,David,2,noisy,"malachi chapter three verse ten","chapter three verse ten",malachi 3:10,(none),False
+book-of,Zira,2,quiet,"the book of acts one verse eight","book of acts one verse eight",acts 1:8,acts 1:8,True
+chapter-verse,Zira,0,quiet,"first peter chapter five verse seven","first peter chapter five verse seven",1peter 5:7,1peter 5:7,True
+sentence,Zira,2,quiet,"turn with me to proverbs chapter three verse five","peter proverbs chapter three verse five",proverbs 3:5,proverbs 3:5,True
+range-through,David,2,quiet,"romans eight verses twenty eight through thirty","romans eight verses twenty eight through thirty",romans 8:28-30,romans 8:28-30,True
+bare-numbers,David,0,noisy,"proverbs three five","proverbs three five",proverbs 3:5,proverbs 3:5,True
+book-of,Zira,-2,noisy,"the book of first corinthians thirteen verse four","hosea first corinthians thirteen verse four",1corinthians 13:4,1corinthians 13:4,True
+sentence,Zira,-2,quiet,"turn with me to revelation chapter twenty one verse four","matthew revelation chapter twenty one verse four",revelation 21:4,revelation 21:4,True
+bare-numbers,Zira,0,quiet,"titus two eleven","titus two eleven",titus 2:11,titus 2:11,True
+bare-numbers,David,-2,quiet,"mark sixteen fifteen","mark sixteen fifteen",mark 16:15,mark 16:15,True
+book-of,Zira,-2,quiet,"the book of proverbs three verse five","the book of proverbs three verse five",proverbs 3:5,proverbs 3:5,True
+sentence,David,0,noisy,"turn with me to revelation chapter twenty one verse four","matthew revelation chapter twenty one verse four",revelation 21:4,revelation 21:4,True
+bare-numbers,David,-2,quiet,"third john one two","the john one two",3john 1:2,john 1:2,False
+book-of,David,0,noisy,"the book of zechariah four verse six","the book of second isaiah four verse six",zechariah 4:6,isaiah 4:6,False
+chapter-verse,Zira,2,clean,"matthew chapter six verse thirty three","matthew chapter six verse thirty three",matthew 6:33,matthew 6:33,True
+book-of,Zira,0,quiet,"the book of second chronicles seven verse fourteen","the book of second chronicles seven verse fourteen",2chronicles 7:14,2chronicles 7:14,True
+bare-numbers,David,0,noisy,"titus two eleven","titus through eleven",titus 2:11,(none),False
+chapter-verse,David,-2,quiet,"titus chapter two verse eleven","titus chapter two verse eleven",titus 2:11,titus 2:11,True
+bare-numbers,Zira,-2,noisy,"galatians five twenty two","revelation five twenty two",galatians 5:22,revelation 5:22,False
+bare-numbers,Zira,0,noisy,"first peter five seven","first peter five seven",1peter 5:7,1peter 5:7,True
+bare-numbers,David,0,clean,"nehemiah eight ten","nehemiah eight ten",nehemiah 8:10,nehemiah 8:10,True
+sentence,David,-2,quiet,"turn with me to luke chapter fifteen verse twenty","two luke chapter fifteen verse twenty",luke 15:20,luke 15:20,True
+sentence,Zira,-2,quiet,"turn with me to second corinthians chapter five verse seventeen","second corinthians chapter five verse seventeen",2corinthians 5:17,2corinthians 5:17,True
+book-of,David,-2,noisy,"the book of first john one verse nine","the book of first john one verse nine",1john 1:9,1john 1:9,True
+sentence,Zira,2,noisy,"turn with me to mark chapter sixteen verse fifteen","through peter mark chapter sixteen verse thirteen",mark 16:15,mark 16:13,False
+book-of,David,0,noisy,"the book of second timothy three verse sixteen","the book of second timothy three verse sixteen",2timothy 3:16,2timothy 3:16,True
+range-through,Zira,2,clean,"psalm twenty three verses one through six","psalm twenty three verses one through six",psalms 23:1-6,psalms 23:1-6,True
+book-of,Zira,2,noisy,"the book of galatians five verse twenty two","the book revelation five verse twenty two",galatians 5:22,revelation 5:22,False
+chapter-verse,David,0,noisy,"romans chapter eight verse twenty eight","romans chapter eight verse twenty eight",romans 8:28,romans 8:28,True
+chapter-verse,David,0,noisy,"micah chapter six verse eight","micah chapter six verse eight",micah 6:8,micah 6:8,True
+book-of,Zira,0,noisy,"the book of romans eight verse twenty eight","the book of romans eight verse twenty eight",romans 8:28,romans 8:28,True
+chapter-verse,David,0,noisy,"philippians chapter four verse thirteen","chapter four verse thirteen",philippians 4:13,(none),False
+bare-numbers,David,-2,clean,"luke fifteen twenty","luke fifteen twenty",luke 15:20,luke 15:20,True
+book-of,David,-2,clean,"the book of first samuel seventeen verse forty seven","the book of first samuel seventeen verse forty seven",1samuel 17:47,1samuel 17:47,True
+chapter-verse,David,-2,quiet,"mark chapter sixteen verse fifteen","mark chapter sixteen verse fifteen",mark 16:15,mark 16:15,True
+book-of,Zira,-2,noisy,"the book of psalm ninety one verse one","psalm ninety one verse one",psalms 91:1,psalms 91:1,True
+bare-numbers,David,-2,quiet,"second timothy three sixteen","second timothy three sixteen",2timothy 3:16,2timothy 3:16,True
+sentence,David,-2,quiet,"turn with me to first samuel chapter seventeen verse forty seven","matthew first samuel chapter seventeen verse forty seven",1samuel 17:47,1samuel 17:47,True
+sentence,David,0,quiet,"turn with me to james chapter one verse five","matthew james chapter one verse five",james 1:5,james 1:5,True
+bare-numbers,David,0,clean,"nehemiah eight ten","nehemiah eight ten",nehemiah 8:10,nehemiah 8:10,True
+range-through,David,2,noisy,"first thessalonians five verses sixteen through eighteen","five verses sixteen through eighteen",1thessalonians 5:16-18,(none),False
+chapter-verse,Zira,2,noisy,"psalm chapter forty six verse ten","psalm chapter forty six verse ten",psalms 46:10,psalms 46:10,True
+sentence,David,0,noisy,"turn with me to ezekiel chapter thirty six verse twenty six","two ezekiel chapter thirty six verse twenty six",ezekiel 36:26,ezekiel 36:26,True
+book-of,Zira,2,noisy,"the book of first peter five verse seven","first peter five verse seven",1peter 5:7,1peter 5:7,True
+chapter-verse,Zira,0,noisy,"second corinthians chapter five verse seventeen","second corinthians chapter five verse seventeen",2corinthians 5:17,2corinthians 5:17,True
+range-to,Zira,-2,noisy,"psalm chapter ninety one verse one to two","psalm chapter ninety one verse one to two",psalms 91:1-2,psalms 91:1-2,True
+bare-numbers,David,0,quiet,"psalm twenty three one","psalm twenty three one",psalms 23:1,psalms 23:1,True
+sentence,Zira,-2,clean,"turn with me to philippians chapter four verse thirteen","chapter four verse thirteen",philippians 4:13,(none),False
+bare-numbers,Zira,0,noisy,"psalm twenty three one","psalm twenty three one",psalms 23:1,psalms 23:1,True
+bare-numbers,Zira,0,quiet,"second timothy three sixteen","second timothy three sixteen",2timothy 3:16,2timothy 3:16,True
+book-of,Zira,0,quiet,"the book of colossians three verse twenty three","three verse twenty three",colossians 3:23,(none),False
+bare-numbers,David,2,clean,"second chronicles seven fourteen","second chronicles seven fourteen",2chronicles 7:14,2chronicles 7:14,True
+sentence,David,0,quiet,"turn with me to deuteronomy chapter thirty one verse six","deuteronomy chapter thirty one verse six",deuteronomy 31:6,deuteronomy 31:6,True
+bare-numbers,Zira,2,quiet,"first peter five seven","first peter five seven",1peter 5:7,1peter 5:7,True
+bare-numbers,Zira,2,quiet,"malachi three ten","three ten",malachi 3:10,(none),False
+sentence,Zira,-2,clean,"turn with me to psalm chapter one hundred and fifty verse six","to psalm chapter one hundred and fifty verse six",psalms 150:6,psalms 150:6,True
+chapter-verse,Zira,0,quiet,"psalm chapter one hundred and fifty verse six","psalm chapter one hundred and fifty verse six",psalms 150:6,psalms 150:6,True
+sentence,Zira,-2,quiet,"turn with me to ezekiel chapter thirty six verse twenty six","deuteronomy two ezekiel chapter thirty six verse twenty six",ezekiel 36:26,ezekiel 36:26,True
+bare-numbers,Zira,-2,clean,"habakkuk two three","two three",habakkuk 2:3,(none),False
+chapter-verse,David,2,quiet,"colossians chapter three verse twenty three","chapter three verse twenty three",colossians 3:23,(none),False
+sentence,Zira,-2,noisy,"turn with me to micah chapter six verse eight","deuteronomy two micah chapter six verse eight",micah 6:8,micah 6:8,True
+bare-numbers,Zira,-2,quiet,"first samuel seventeen forty seven","first samuel seventeen forty seven",1samuel 17:47,1samuel 17:47,True
+book-of,David,2,quiet,"the book of daniel three verse seventeen","the book of daniel three verse seventeen",daniel 3:17,daniel 3:17,True
+bare-numbers,David,0,quiet,"second kings six sixteen","second kings six sixteen",2kings 6:16,2kings 6:16,True
+bare-numbers,Zira,-2,clean,"zechariah four six","four six",zechariah 4:6,(none),False
+chapter-verse,Zira,0,clean,"jeremiah chapter twenty nine verse eleven","jeremiah chapter twenty nine verse eleven",jeremiah 29:11,jeremiah 29:11,True
+bare-numbers,Zira,0,noisy,"exodus fourteen fourteen","exodus fourteen fourteen",exodus 14:14,exodus 14:14,True
+chapter-verse,David,-2,noisy,"zechariah chapter four verse six","chapter four verse",zechariah 4:6,(none),False
+bare-numbers,Zira,-2,quiet,"exodus fourteen fourteen","exodus fourteen fourteen",exodus 14:14,exodus 14:14,True
+book-of,Zira,-2,clean,"the book of john three verse sixteen","the book of john three verse sixteen",john 3:16,john 3:16,True
+chapter-verse,Zira,-2,noisy,"titus chapter two verse eleven","titus chapter two verse eleven",titus 2:11,titus 2:11,True
+range-through,David,0,clean,"psalm ninety one verses one through two","psalm ninety one verses one through two",psalms 91:1-2,psalms 91:1-2,True
+range-to,Zira,-2,quiet,"galatians chapter five verse twenty two to twenty three","revelation chapter five verse twenty two to twenty three",galatians 5:22-23,revelation 5:22-23,False
+sentence,David,-2,noisy,"turn with me to acts chapter one verse eight","matthew acts chapter one verse eight",acts 1:8,acts 1:8,True
+book-of,Zira,-2,quiet,"the book of john three verse sixteen","the book of john three verse sixteen",john 3:16,john 3:16,True
+bare-numbers,David,0,noisy,"proverbs three five","proverbs three five",proverbs 3:5,proverbs 3:5,True
+range-to,David,-2,noisy,"genesis chapter one verse one to three","genesis chapter one verse one two three",genesis 1:1-3,genesis 1:1,False
+sentence,David,0,quiet,"turn with me to luke chapter fifteen verse twenty","to luke chapter fifteen verse twenty",luke 15:20,luke 15:20,True
+book-of,Zira,-2,noisy,"the book of third john one verse two","book third john one verse two",3john 1:2,3john 1:2,True
+bare-numbers,Zira,0,noisy,"proverbs three five","proverbs three five",proverbs 3:5,proverbs 3:5,True
+chapter-verse,Zira,-2,noisy,"nehemiah chapter eight verse ten","nehemiah chapter eight verse ten",nehemiah 8:10,nehemiah 8:10,True
+bare-numbers,David,-2,clean,"first samuel seventeen forty seven","first samuel seventeen forty seven",1samuel 17:47,1samuel 17:47,True
+chapter-verse,David,-2,quiet,"psalm chapter twenty three verse one","psalm chapter twenty three verse one",psalms 23:1,psalms 23:1,True
+bare-numbers,David,-2,clean,"mark sixteen fifteen","mark sixteen fifteen",mark 16:15,mark 16:15,True
+range-to,David,2,clean,"first corinthians chapter thirteen verse four to seven","first corinthians chapter thirteen verse forty seven",1corinthians 13:4-7,1corinthians 13:47,False
+bare-numbers,David,2,noisy,"first john one nine","first john one nine",1john 1:9,1john 1:9,True
+chapter-verse,David,2,noisy,"titus chapter two verse eleven","titus chapter two verse eleven",titus 2:11,titus 2:11,True
+book-of,David,0,quiet,"the book of nehemiah eight verse ten","the book of nehemiah verse ten",nehemiah 8:10,(none),False
+bare-numbers,Zira,2,quiet,"john three sixteen","john three sixteen",john 3:16,john 3:16,True
+book-of,David,0,quiet,"the book of psalm ninety one verse one","the book of psalm ninety one verse one",psalms 91:1,psalms 91:1,True
+bare-numbers,David,2,noisy,"colossians three twenty three","",colossians 3:23,(none),False
+book-of,David,0,clean,"the book of luke fifteen verse twenty","the book of luke fifteen verse twenty",luke 15:20,luke 15:20,True
+sentence,Zira,2,noisy,"turn with me to genesis chapter one verse one","deuteronomy to genesis chapter one verse one",genesis 1:1,genesis 1:1,True
+bare-numbers,Zira,-2,quiet,"luke fifteen twenty","luke fifteen twenty",luke 15:20,luke 15:20,True
+bare-numbers,Zira,-2,noisy,"deuteronomy thirty one six","two deuteronomy thirty one six",deuteronomy 31:6,deuteronomy 31:6,True
+sentence,David,-2,clean,"turn with me to acts chapter one verse eight","two acts chapter one verse eight",acts 1:8,acts 1:8,True
+bare-numbers,Zira,2,quiet,"malachi three ten","three ten",malachi 3:10,(none),False
+bare-numbers,Zira,-2,quiet,"deuteronomy thirty one six","two deuteronomy thirty one six",deuteronomy 31:6,deuteronomy 31:6,True
+chapter-verse,David,-2,noisy,"daniel chapter three verse seventeen","daniel chapter three verse seventeen",daniel 3:17,daniel 3:17,True
+sentence,David,2,clean,"turn with me to psalm chapter one hundred and thirty nine verse fourteen","psalm chapter one hundred and thirty nine verse fourteen",psalms 139:14,psalms 139:14,True
+bare-numbers,David,2,noisy,"hebrews eleven one","hebrews eleven one",hebrews 11:1,hebrews 11:1,True
+chapter-verse,David,0,noisy,"zechariah chapter four verse six","chapter four verse six",zechariah 4:6,(none),False
+sentence,David,2,clean,"turn with me to psalm chapter one hundred and thirty nine verse fourteen","psalm chapter one hundred and thirty nine verse fourteen",psalms 139:14,psalms 139:14,True
+sentence,David,-2,noisy,"turn with me to john chapter three verse sixteen","matthew john chapter three verse sixteen",john 3:16,john 3:16,True
+book-of,Zira,2,clean,"the book of jeremiah twenty nine verse eleven","the book of jeremiah twenty nine verse eleven",jeremiah 29:11,jeremiah 29:11,True
+book-of,David,-2,quiet,"the book of psalm twenty three verse one","the book of psalm twenty three verse one",psalms 23:1,psalms 23:1,True
+bare-numbers,David,-2,quiet,"second kings six sixteen","second kings six sixteen",2kings 6:16,2kings 6:16,True
+chapter-verse,David,-2,quiet,"hebrews chapter eleven verse one","hebrews chapter eleven verse one",hebrews 11:1,hebrews 11:1,True
+bare-numbers,David,-2,clean,"psalm forty six ten","psalm forty six ten",psalms 46:10,psalms 46:10,True
+chapter-verse,Zira,0,clean,"joshua chapter one verse nine","joshua chapter one verse nine",joshua 1:9,joshua 1:9,True
+bare-numbers,David,0,noisy,"revelation twenty one four","revelation twenty one four",revelation 21:4,revelation 21:4,True
+sentence,David,2,noisy,"turn with me to hebrews chapter eleven verse one","peter hebrews chapter eleven verse one",hebrews 11:1,hebrews 11:1,True
+bare-numbers,David,0,noisy,"first corinthians thirteen four","first corinthians thirteen four",1corinthians 13:4,1corinthians 13:4,True
+bare-numbers,Zira,-2,quiet,"psalm forty six ten","psalm forty six ten",psalms 46:10,psalms 46:10,True
+chapter-verse,Zira,2,noisy,"daniel chapter three verse seventeen","daniel chapter three verse seventeen",daniel 3:17,daniel 3:17,True
+bare-numbers,Zira,-2,noisy,"ephesians two eight","ephesians two eight",ephesians 2:8,ephesians 2:8,True
+bare-numbers,Zira,-2,noisy,"second timothy three sixteen","second timothy three sixteen",2timothy 3:16,2timothy 3:16,True
+sentence,David,0,clean,"turn with me to hebrews chapter eleven verse one","two hebrews chapter eleven verse one",hebrews 11:1,hebrews 11:1,True
+sentence,Zira,-2,noisy,"turn with me to hebrews chapter eleven verse one","deuteronomy two hebrews chapter eleven verse one",hebrews 11:1,hebrews 11:1,True
+range-to,David,-2,noisy,"psalm chapter twenty three verse one to six","psalm chapter twenty three verse one two six",psalms 23:1-6,psalms 23:1,False
+bare-numbers,Zira,0,noisy,"second timothy three sixteen","second timothy three sixteen",2timothy 3:16,2timothy 3:16,True
+book-of,David,0,quiet,"the book of john three verse sixteen","the book of john three verse sixteen",john 3:16,john 3:16,True
+sentence,David,0,clean,"turn with me to colossians chapter three verse twenty three","chapter three verse twenty three",colossians 3:23,(none),False
+bare-numbers,Zira,0,quiet,"jeremiah twenty nine eleven","jeremiah twenty nine eleven",jeremiah 29:11,jeremiah 29:11,True
+sentence,Zira,-2,clean,"turn with me to genesis chapter one verse one","to genesis chapter one verse one",genesis 1:1,genesis 1:1,True
+chapter-verse,David,0,noisy,"first samuel chapter seventeen verse forty seven","verse samuel chapter seventeen verse forty seven",1samuel 17:47,(none),False
+book-of,Zira,0,clean,"the book of zechariah four verse six","the book of  isaiah four verse six",zechariah 4:6,isaiah 4:6,False
+sentence,David,-2,quiet,"turn with me to philippians chapter four verse thirteen","chapter four verse thirteen",philippians 4:13,(none),False
+sentence,David,0,clean,"turn with me to deuteronomy chapter thirty one verse six","deuteronomy chapter thirty one verse six",deuteronomy 31:6,deuteronomy 31:6,True
+book-of,Zira,2,noisy,"the book of titus two verse eleven","titus two verse eleven",titus 2:11,titus 2:11,True
+book-of,Zira,2,noisy,"the book of acts one verse eight","book acts one verse eight",acts 1:8,acts 1:8,True
+book-of,David,-2,quiet,"the book of second timothy three verse sixteen","the book of second timothy three verse sixteen",2timothy 3:16,2timothy 3:16,True
+sentence,David,-2,clean,"turn with me to psalm chapter one hundred and thirty nine verse fourteen","two psalm chapter one hundred and thirty nine verse fourteen",psalms 139:14,psalms 139:14,True
+chapter-verse,David,2,quiet,"john chapter three verse sixteen","john chapter three verse sixteen",john 3:16,john 3:16,True
+sentence,David,0,clean,"turn with me to second timothy chapter three verse sixteen","two second timothy chapter three verse sixteen",2timothy 3:16,2timothy 3:16,True
+chapter-verse,Zira,-2,noisy,"psalm chapter forty six verse ten","psalm chapter forty six verse ten",psalms 46:10,psalms 46:10,True
+sentence,Zira,2,quiet,"turn with me to romans chapter eight verse twenty eight","deuteronomy to romans chapter eight verse twenty eight",romans 8:28,romans 8:28,True
+bare-numbers,David,0,clean,"first thessalonians five sixteen","first  five sixteen",1thessalonians 5:16,(none),False
+sentence,David,2,noisy,"turn with me to deuteronomy chapter thirty one verse six","to deuteronomy chapter thirty one verse six",deuteronomy 31:6,deuteronomy 31:6,True
+chapter-verse,David,-2,quiet,"genesis chapter one verse one","genesis chapter one verse one",genesis 1:1,genesis 1:1,True
+book-of,Zira,0,noisy,"the book of first peter five verse seven","first peter five verse seven",1peter 5:7,1peter 5:7,True
+book-of,Zira,2,clean,"the book of malachi three verse ten","the  three verse ten",malachi 3:10,(none),False
+bare-numbers,Zira,-2,noisy,"joshua one nine","joshua one nine",joshua 1:9,joshua 1:9,True
+sentence,David,-2,clean,"turn with me to second corinthians chapter five verse seventeen","two second corinthians chapter five verse seventeen",2corinthians 5:17,2corinthians 5:17,True
+chapter-verse,David,-2,clean,"romans chapter eight verse twenty eight","romans chapter eight verse twenty eight",romans 8:28,romans 8:28,True
+bare-numbers,David,0,clean,"titus two eleven","titus two eleven",titus 2:11,titus 2:11,True
+bare-numbers,David,-2,noisy,"first peter five seven","first peter five seven",1peter 5:7,1peter 5:7,True
+book-of,Zira,2,noisy,"the book of second kings six verse sixteen","second kings six verse sixteen",2kings 6:16,2kings 6:16,True
+bare-numbers,David,0,clean,"second kings six sixteen","second kings six sixteen",2kings 6:16,2kings 6:16,True
+sentence,David,-2,clean,"turn with me to proverbs chapter three verse five","two proverbs chapter three verse five",proverbs 3:5,proverbs 3:5,True
+sentence,David,0,clean,"turn with me to daniel chapter three verse seventeen","two daniel chapter three verse seventeen",daniel 3:17,daniel 3:17,True
+book-of,Zira,2,noisy,"the book of colossians three verse twenty three","three verse twenty three",colossians 3:23,(none),False
+sentence,David,-2,noisy,"turn with me to zechariah chapter four verse six","matthew second isaiah chapter four verse six",zechariah 4:6,isaiah 4:6,False
+chapter-verse,Zira,-2,clean,"psalm chapter forty six verse ten","psalm chapter forty six verse ten",psalms 46:10,psalms 46:10,True
+bare-numbers,Zira,0,clean,"isaiah forty thirty one","isaiah forty thirty one",isaiah 40:31,isaiah 40:31,True
+book-of,Zira,0,clean,"the book of exodus fourteen verse fourteen","the book of exodus fourteen verse fourteen",exodus 14:14,exodus 14:14,True
+book-of,Zira,-2,quiet,"the book of first samuel seventeen verse forty seven","the book of first samuel seventeen verse forty seven",1samuel 17:47,1samuel 17:47,True
+bare-numbers,Zira,0,noisy,"malachi three ten","three ten",malachi 3:10,(none),False
+range-through,Zira,0,clean,"genesis one verses one through three","genesis one verses one through three",genesis 1:1-3,genesis 1:1-3,True
+book-of,Zira,-2,noisy,"the book of habakkuk two verse three","two verse three",habakkuk 2:3,(none),False
+range-through,David,0,quiet,"romans eight verses twenty eight through thirty","romans eight verses twenty eight through thirty",romans 8:28-30,romans 8:28-30,True
+range-through,Zira,0,noisy,"psalm ninety one verses one through two","psalm ninety one verses one through two",psalms 91:1-2,psalms 91:1-2,True
+bare-numbers,David,2,quiet,"exodus fourteen fourteen","exodus fourteen fourteen",exodus 14:14,exodus 14:14,True
+bare-numbers,Zira,-2,clean,"galatians five twenty two","five twenty two",galatians 5:22,(none),False
+sentence,David,2,quiet,"turn with me to zechariah chapter four verse six","chapter four verse six",zechariah 4:6,(none),False
+bare-numbers,David,0,quiet,"isaiah forty thirty one","isaiah forty thirty one",isaiah 40:31,isaiah 40:31,True
+sentence,Zira,-2,clean,"turn with me to ezekiel chapter thirty six verse twenty six","two ezekiel chapter thirty six verse twenty six",ezekiel 36:26,ezekiel 36:26,True
+bare-numbers,Zira,2,clean,"philippians four thirteen","four thirteen",philippians 4:13,(none),False
+bare-numbers,Zira,-2,clean,"titus two eleven","titus two eleven",titus 2:11,titus 2:11,True
+sentence,Zira,0,clean,"turn with me to james chapter one verse five","james chapter one verse five",james 1:5,james 1:5,True
+range-through,Zira,-2,quiet,"galatians five verses twenty two through twenty three","revelation five verses twenty two through twenty three",galatians 5:22-23,revelation 5:22-23,False
+bare-numbers,David,-2,clean,"first peter five seven","first peter five seven",1peter 5:7,1peter 5:7,True
+sentence,David,0,noisy,"turn with me to hebrews chapter eleven verse one","matthew hebrews chapter eleven verse one",hebrews 11:1,hebrews 11:1,True
+bare-numbers,Zira,2,clean,"daniel three seventeen","daniel three seventeen",daniel 3:17,daniel 3:17,True
+bare-numbers,David,2,quiet,"hebrews eleven one","hebrews eleven one",hebrews 11:1,hebrews 11:1,True
+sentence,David,-2,noisy,"turn with me to titus chapter two verse eleven","matthew titus chapter two verse eleven",titus 2:11,titus 2:11,True
+range-to,Zira,0,quiet,"romans chapter eight verse twenty eight to thirty","romans chapter eight verse twenty eight thirty",romans 8:28-30,romans 8:28,False
+book-of,David,0,clean,"the book of psalm one hundred and nineteen verse one hundred and five","the book of psalm one hundred and nineteen verse one hundred and five",psalms 119:105,psalms 119:105,True
+chapter-verse,David,0,quiet,"philippians chapter four verse thirteen","chapter four verse thirteen",philippians 4:13,(none),False
+book-of,David,0,clean,"the book of lamentations three verse twenty two","the book of lamentations three verse twenty two",lamentations 3:22,lamentations 3:22,True
+sentence,David,0,clean,"turn with me to psalm chapter one hundred and thirty nine verse fourteen","two psalm chapter one hundred and thirty nine verse fourteen",psalms 139:14,psalms 139:14,True
+book-of,Zira,2,clean,"the book of isaiah forty verse thirty one","the book of isaiah forty verse thirty one",isaiah 40:31,isaiah 40:31,True
+sentence,David,2,clean,"turn with me to isaiah chapter forty verse thirty one","two isaiah chapter forty verse thirty one",isaiah 40:31,isaiah 40:31,True
+book-of,Zira,2,noisy,"the book of psalm forty six verse ten","psalm forty six verse ten",psalms 46:10,psalms 46:10,True
+bare-numbers,Zira,2,noisy,"first thessalonians five sixteen","first  five sixteen",1thessalonians 5:16,(none),False
+book-of,Zira,2,quiet,"the book of malachi three verse ten","three verse ten",malachi 3:10,(none),False
+bare-numbers,Zira,2,noisy,"third john one two","john one two",3john 1:2,john 1:2,False
+book-of,Zira,-2,clean,"the book of micah six verse eight","the book of micah six verse eight",micah 6:8,micah 6:8,True
+sentence,Zira,-2,clean,"turn with me to first peter chapter five verse seven","to first peter chapter five verse seven",1peter 5:7,1peter 5:7,True
+chapter-verse,David,0,quiet,"joshua chapter one verse nine","joshua chapter one verse nine",joshua 1:9,joshua 1:9,True
+book-of,David,-2,noisy,"the book of habakkuk two verse three","the book of ezekiel two verse three",habakkuk 2:3,ezekiel 2:3,False
+bare-numbers,Zira,0,noisy,"malachi three ten","three ten",malachi 3:10,(none),False
+book-of,Zira,2,clean,"the book of joshua one verse nine","the book of joshua one verse nine",joshua 1:9,joshua 1:9,True
+chapter-verse,David,0,noisy,"psalm chapter one hundred and nineteen verse one hundred and five","psalm chapter one hundred and nineteen verse one hundred and five",psalms 119:105,psalms 119:105,True
+chapter-verse,Zira,2,noisy,"luke chapter fifteen verse twenty","chapter fifteen verse twenty",luke 15:20,(none),False
+sentence,David,2,clean,"turn with me to micah chapter six verse eight","two micah chapter six verse eight",micah 6:8,micah 6:8,True
+chapter-verse,David,2,clean,"revelation chapter twenty one verse four","revelation chapter twenty one verse four",revelation 21:4,revelation 21:4,True
+chapter-verse,David,2,quiet,"lamentations chapter three verse twenty two","lamentations chapter three verse twenty two",lamentations 3:22,lamentations 3:22,True
+bare-numbers,Zira,2,clean,"psalm one hundred and fifty six","psalm one hundred and fifty six",psalms 150:6,(none),False
+bare-numbers,David,-2,quiet,"isaiah forty thirty one","isaiah forty thirty one",isaiah 40:31,isaiah 40:31,True
+sentence,Zira,0,quiet,"turn with me to second corinthians chapter five verse seventeen","deuteronomy to second corinthians chapter five verse seventeen",2corinthians 5:17,2corinthians 5:17,True
+sentence,Zira,0,clean,"turn with me to ezekiel chapter thirty six verse twenty six","two ezekiel chapter thirty six verse twenty six",ezekiel 36:26,ezekiel 36:26,True
+book-of,David,0,quiet,"the book of first peter five verse seven","the book first peter five verse seven",1peter 5:7,1peter 5:7,True
+sentence,David,2,clean,"turn with me to psalm chapter twenty three verse one","psalm chapter twenty three verse one",psalms 23:1,psalms 23:1,True
+chapter-verse,Zira,2,quiet,"psalm chapter ninety one verse one","psalm chapter ninety one verse one",psalms 91:1,psalms 91:1,True
+sentence,David,-2,quiet,"turn with me to isaiah chapter forty verse thirty one","two isaiah chapter forty verse thirty one",isaiah 40:31,isaiah 40:31,True
+chapter-verse,David,0,noisy,"second chronicles chapter seven verse fourteen","second chronicles chapter seven verse fourteen",2chronicles 7:14,2chronicles 7:14,True
+book-of,Zira,-2,clean,"the book of genesis one verse one","the book of genesis one verse one",genesis 1:1,genesis 1:1,True
+chapter-verse,Zira,-2,noisy,"lamentations chapter three verse twenty two","lamentations chapter three verse twenty two",lamentations 3:22,lamentations 3:22,True
+chapter-verse,Zira,0,clean,"first john chapter one verse nine","first john chapter one verse nine",1john 1:9,1john 1:9,True
+chapter-verse,David,-2,noisy,"nehemiah chapter eight verse ten","nehemiah chapter eight verse ten",nehemiah 8:10,nehemiah 8:10,True
+sentence,Zira,0,noisy,"turn with me to ephesians chapter two verse eight","deuteronomy two ephesians chapter to verse eight",ephesians 2:8,(none),False
+book-of,David,-2,quiet,"the book of john three verse sixteen","the book of john three verse sixteen",john 3:16,john 3:16,True
+book-of,David,0,quiet,"the book of isaiah forty verse thirty one","the book of isaiah forty verse thirty one",isaiah 40:31,isaiah 40:31,True
